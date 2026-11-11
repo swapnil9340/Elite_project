@@ -228,7 +228,7 @@ export default function CityPage({ params }) {
 
       <section className="section service-grid">
         <h2 className="section-title">Services Available in {city.name}</h2>
-        {services.map((s) => (
+        {services.filter((s) => s.cityPages !== false).map((s) => (
           <Link
             key={s.slug}
             href={`/city/${city.slug}/${s.slug}`}

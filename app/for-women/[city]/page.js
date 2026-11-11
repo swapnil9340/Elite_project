@@ -200,7 +200,7 @@ export default function ForWomenCityPage({ params }) {
         <h2 className="section-title">
           {city.name} Mein Available Services (Sirf Ladies Ke Liye)
         </h2>
-        {services.map((s) => (
+        {services.filter((s) => s.forWomenPage !== false).map((s) => (
           <div key={s.slug} className="service-card">
             <h3>
               {s.name} for Women in {city.name}

@@ -197,7 +197,7 @@ function CityBlogLinks({ citySlug }) {
           <Link href={`/city/${city.slug}`} className="city-badge">
             All {city.name} Services
           </Link>
-          {services.map((s) => (
+          {services.filter((s) => s.cityPages !== false).map((s) => (
             <Link
               key={s.slug}
               href={`/city/${city.slug}/${s.slug}`}

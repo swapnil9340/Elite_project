@@ -17,23 +17,29 @@ export function generateMetadata({ params }) {
   const service = getServiceBySlug(params.slug);
   if (!service) return {};
 
-  const title = `Best ${service.name} India | Top Verified, Discreet & No Hidden Charges – Safe Companion`;
-  const description = `Best ${service.name.toLowerCase()} in India — top verified options. ${service.intro} Available in 50+ Indian cities with transparent pricing.`;
+  const title =
+    service.metaTitle ||
+    `Best ${service.name} India | Top Verified, Discreet & No Hidden Charges – Safe Companion`;
+  const description =
+    service.metaDescription ||
+    `Best ${service.name.toLowerCase()} in India — top verified options. ${service.intro} Available in 50+ Indian cities with transparent pricing.`;
 
   return {
     title,
     description,
-    keywords: [
-      `best ${service.name.toLowerCase()} India`,
-      `top ${service.name.toLowerCase()} India`,
-      `best ${service.name.toLowerCase()} near me`,
-      `top verified ${service.name.toLowerCase()}`,
-      `${service.name.toLowerCase()} contact number India`,
-      `cheap ${service.name.toLowerCase()} India`,
-      `online ${service.name.toLowerCase()} booking`,
-      `verified ${service.name.toLowerCase()} India`,
-      ...service.keywords,
-    ],
+    keywords: service.metaTitle
+      ? service.keywords
+      : [
+          `best ${service.name.toLowerCase()} India`,
+          `top ${service.name.toLowerCase()} India`,
+          `best ${service.name.toLowerCase()} near me`,
+          `top verified ${service.name.toLowerCase()}`,
+          `${service.name.toLowerCase()} contact number India`,
+          `cheap ${service.name.toLowerCase()} India`,
+          `online ${service.name.toLowerCase()} booking`,
+          `verified ${service.name.toLowerCase()} India`,
+          ...service.keywords,
+        ],
     alternates: { canonical: `/services/${service.slug}` },
     openGraph: {
       title,
@@ -104,7 +110,7 @@ export default function ServicePage({ params }) {
       </nav>
 
       <section className="hero">
-        <p className="eyebrow">{service.name} – All India</p>
+        <p className="eyebrow">{service.name} – {service.coverageLabel || "All India"}</p>
         <h1>{service.h1}</h1>
         <p className="hero-copy">{service.intro}</p>
 
@@ -130,6 +136,23 @@ export default function ServicePage({ params }) {
           </Link>
         </div>
       </section>
+
+      {service.contentSections?.map((section) => (
+        <section className="section" key={section.heading}>
+          <h2>{section.heading}</h2>
+          {section.paragraphs.map((paragraph, index) => (
+            <p key={`${section.heading}-${index}`}>
+              {paragraph}
+              {section.link && index === section.paragraphs.length - 1 ? (
+                <>
+                  {" "}
+                  <Link href={section.link.href}>{section.link.label}</Link>.
+                </>
+              ) : null}
+            </p>
+          ))}
+        </section>
+      ))}
 
       <section id="connect" className="section connect-section">
         <h2 className="section-title">Connect With Us</h2>
@@ -163,16 +186,28 @@ export default function ServicePage({ params }) {
       </section>
 
       <section className="section cities-section">
-        <h2>{service.name} Available In These Cities</h2>
-        <p>Click your city to view local {service.name.toLowerCase()} details.</p>
+        <h2>
+          {service.cityPages !== false
+            ? `${service.name} Available In These Cities`
+            : `Check City Information for ${service.name}`}
+        </h2>
+        <p>
+          {service.cityPages !== false
+            ? `Click your city to view local ${service.name.toLowerCase()} details.`
+            : "These city pages provide location information. Contact us to confirm current service availability, scope, and terms for your city."}
+        </p>
         <div className="cities-grid">
-          {cities.slice(0, 30).map((c) => (
+          {cities.map((c) => (
             <Link
               key={c.slug}
-              href={`/city/${c.slug}`}
+              href={
+                service.cityPages !== false
+                  ? `/city/${c.slug}/${service.slug}`
+                  : `/city/${c.slug}`
+              }
               className="city-badge"
             >
-              {c.name}
+              {service.cityPages !== false ? `${service.name} in ${c.name}` : c.name}
             </Link>
           ))}
         </div>

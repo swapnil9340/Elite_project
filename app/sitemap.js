@@ -41,6 +41,7 @@ export default function sitemap({ id }) {
       { url: `${SITE_URL}/about`, lastModified, changeFrequency: "monthly", priority: 0.8 },
       { url: `${SITE_URL}/contact`, lastModified, changeFrequency: "monthly", priority: 0.9 },
       { url: `${SITE_URL}/services`, lastModified, changeFrequency: "weekly", priority: 0.9 },
+      { url: `${SITE_URL}/guides/lesbian-companion-booking`, lastModified, changeFrequency: "monthly", priority: 0.75 },
       { url: `${SITE_URL}/city`, lastModified, changeFrequency: "weekly", priority: 0.9 },
       { url: `${SITE_URL}/blog`, lastModified, changeFrequency: "weekly", priority: 0.9 },
       { url: `${SITE_URL}/join`, lastModified, changeFrequency: "weekly", priority: 0.95 },
@@ -65,7 +66,7 @@ export default function sitemap({ id }) {
           priority: 1.0,
         });
       }
-      for (const s of services) {
+      for (const s of services.filter((service) => service.cityPages !== false)) {
         priorityCityUrls.push({
           url: `${SITE_URL}/city/${slug}/${s.slug}`,
           lastModified,
@@ -104,7 +105,7 @@ export default function sitemap({ id }) {
     const entries = [];
     for (const c of cities) {
       if (isPriority(c.slug)) continue;
-      for (const s of services) {
+      for (const s of services.filter((service) => service.cityPages !== false)) {
         entries.push({
           url: `${SITE_URL}/city/${c.slug}/${s.slug}`,
           lastModified,

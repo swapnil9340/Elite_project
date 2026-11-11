@@ -39,9 +39,9 @@ export default function ServicesIndex() {
         <p className="eyebrow">All Services</p>
         <h1>All Companion Services Offered by Safe Companion India</h1>
         <p className="hero-copy">
-          Choose from our complete range of verified services. Every service is
-          available in 50+ Indian cities with transparent pricing and zero
-          hidden charges.
+          Browse the services listed on this site. Availability, booking scope,
+          and rates can vary by city and date; confirm the details before
+          arranging a booking.
         </p>
       </section>
 
@@ -75,6 +75,27 @@ export default function ServicesIndex() {
           particular profile is free on your requested date, so confirm
           availability directly before making plans.
         </p>
+      </section>
+
+      <section className="section alt">
+        <h2>Guides for Female Companionship</h2>
+        <ul className="feature-list">
+          <li>
+            <Link href="/services/female-companion-service">
+              Female companion enquiries for adults
+            </Link>
+          </li>
+          <li>
+            <Link href="/services/lesbian-companion-service">
+              Female-for-female companion service
+            </Link>
+          </li>
+          <li>
+            <Link href="/guides/lesbian-companion-booking">
+              Booking guide for lesbian and queer women
+            </Link>
+          </li>
+        </ul>
       </section>
 
       <section className="section cities-section">

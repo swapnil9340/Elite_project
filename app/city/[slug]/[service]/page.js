@@ -13,7 +13,7 @@ const emailLink = `mailto:contact@safecompanion.in?subject=Companion%20Booking%2
 export function generateStaticParams() {
   const params = [];
   for (const c of cities) {
-    for (const s of services) {
+    for (const s of services.filter((item) => item.cityPages !== false)) {
       params.push({ slug: c.slug, service: s.slug });
     }
   }
@@ -23,7 +23,7 @@ export function generateStaticParams() {
 export function generateMetadata({ params }) {
   const city = getCityBySlug(params.slug);
   const service = getServiceBySlug(params.service);
-  if (!city || !service) return {};
+  if (!city || !service || service.cityPages === false) return {};
 
   const featured = getFeaturedCitySeo(city.slug);
   const featuredService = featured?.perService?.[service.slug];
@@ -67,7 +67,7 @@ export function generateMetadata({ params }) {
 export default function CityServicePage({ params }) {
   const city = getCityBySlug(params.slug);
   const service = getServiceBySlug(params.service);
-  if (!city || !service) notFound();
+  if (!city || !service || service.cityPages === false) notFound();
 
   const content = buildPageContent(city, service);
   const { profile, intro, whyUs, pricing, booking, safety, testimonials } = content;
@@ -423,7 +423,7 @@ export default function CityServicePage({ params }) {
         <h2>Other Services in {city.name}</h2>
         <div className="cities-grid">
           {services
-            .filter((s) => s.slug !== service.slug)
+            .filter((s) => s.slug !== service.slug && s.cityPages !== false)
             .map((s) => (
               <Link key={s.slug} href={`/city/${city.slug}/${s.slug}`} className="city-badge">
                 {s.name}

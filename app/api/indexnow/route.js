@@ -33,10 +33,11 @@ function buildAllUrls() {
   for (const s of services) urls.push(`${SITE_URL}/services/${s.slug}`);
   for (const c of cities) {
     urls.push(`${SITE_URL}/city/${c.slug}`);
-    for (const s of services) {
+    for (const s of services.filter((service) => service.cityPages !== false)) {
       urls.push(`${SITE_URL}/city/${c.slug}/${s.slug}`);
     }
   }
+  urls.push(`${SITE_URL}/guides/lesbian-companion-booking`);
   for (const p of posts) urls.push(`${SITE_URL}/blog/${p.slug}`);
   for (const j of jobs) urls.push(`${SITE_URL}/join/${j.slug}`);
   return urls;

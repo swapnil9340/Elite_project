@@ -142,9 +142,13 @@ export const services = [
   {
     slug: "lesbian-companion-service",
     name: "Lesbian Companion Service",
-    h1: "Verified Lesbian Companion Service in India — Ladies for Ladies, Discreet & Safe",
+    h1: "Lesbian Companion Service in India — Female Companionship for Women",
+    metaTitle: "Lesbian Companion Service in India",
+    metaDescription:
+      "Information about female-for-female companionship for adult women in listed Indian cities. Ask about current profiles, booking scope, availability, and price.",
+    coverageLabel: "Listed Cities",
     intro:
-      "Safe Companion India offers a discreet, verified female-for-female companion service across major Indian cities — for lesbian, bisexual, queer and curious women looking for safe meet-ups, companionship, friendship, dates or emotional support. Sirf ladies ke liye, sirf ladies ke saath. 100% confidential, transparent pricing, zero hidden charges, no advance payment.",
+      "A female-for-female companion option for adult women seeking company for a social occasion, outing, or conversation. Contact Safe Companion India to ask which profiles and cities are currently available, what the booking includes, and the full price before making arrangements.",
     keywords: [
       "lesbian companion service India",
       "lesbian companion for women India",
@@ -154,36 +158,83 @@ export const services = [
       "female to female companion India",
       "WLW companion service India",
       "queer female companion India",
-      "lesbian dating service India",
       "lesbian meet up India",
-      "lesbian friend service India",
+      "lesbian social companion India",
       "bisexual women companion India",
       "Sapphic companion India",
-      "discreet lesbian companion India",
-      "verified lesbian companion India",
       "lesbian companion booking India",
       "ladki ke liye ladki service",
       "ladki ke liye ladki dost",
       "ladies ke liye ladies sathi",
       "mahila ke liye mahila sathi",
-      "lesbian girlfriend on rent India",
-      "lesbian partner on rent India",
-      "lesbian roleplay companion India",
       "lesbian event partner India",
       "lesbian travel partner India",
       "lesbian wedding date India",
       "ladies-only companion India",
       "female-only companion India",
-      "girls for girls service India",
-      "girl-for-girl companion India",
-      "lesbian housewife companion India",
-      "lesbian working women companion India",
-      "lesbian college girl companion India",
-      "queer dating India service",
-      "lesbian safe space India",
-      "lesbian discreet meeting India",
-      "lesbian companion no advance India",
-      "lesbian companion direct contact India",
+    ],
+    contentSections: [
+      {
+        heading: "Who this companion option is for",
+        paragraphs: [
+          "This listing is for adult women looking for female companionship. You do not need to disclose your sexual orientation to ask about a booking. Profile availability, location, and the exact scope of a meeting should be confirmed before you decide.",
+        ],
+      },
+      {
+        heading: "Discuss expectations and privacy first",
+        paragraphs: [
+          "Before confirming, agree on the date, duration, meeting place, total price, and cancellation terms. Ask what the booking does and does not include, and share only the personal details needed to arrange it. Any meeting should be voluntary, with boundaries respected by everyone.",
+          "For practical questions about choosing a booking, read our ",
+        ],
+        link: {
+          href: "/guides/lesbian-companion-booking",
+          label: "lesbian and queer women’s companion booking guide",
+        },
+      },
+    ],
+  },
+  {
+    slug: "female-companion-service",
+    name: "Female Companion Service",
+    h1: "Female Companion Service in India for Adults — Check City Availability",
+    metaTitle: "Female Companion Service in India for Adults",
+    metaDescription:
+      "Adult female-companion enquiries in cities listed on our site. Confirm current availability, booking scope, full price, and terms before making arrangements.",
+    coverageLabel: "Listed Cities",
+    intro:
+      "Adults of any gender can enquire about female companionship for social occasions, outings, or travel in the cities listed on our site. People may search for this using the term “call girls,” but that phrase can refer to different services. Contact us to confirm the actual scope, current city availability, total price, and terms before making a booking. Enquiries are for adults aged 18 and over.",
+    keywords: [
+      "female companion service India",
+      "female companion for adults India",
+      "female companion for men India",
+      "female companion for women India",
+      "call girls India",
+      "call girl service India",
+      "female companion booking India",
+      "female event companion India",
+      "female travel companion India",
+    ],
+    cityPages: false,
+    forWomenPage: false,
+    hindiPage: false,
+    contentSections: [
+      {
+        heading: "What this listing means",
+        paragraphs: [
+          "The search phrase “call girls” is used in different ways. This page describes enquiries about adult female companionship; it is not a promise that a particular profile, appointment, or additional service is available. Please ask what is included and make sure the answer matches what you are looking for.",
+        ],
+      },
+      {
+        heading: "Confirm the booking details",
+        paragraphs: [
+          "Before agreeing, confirm the city, date, duration, meeting location, full price, and any travel or cancellation charges. Discuss boundaries and expectations in advance. Do not send passwords, one-time passcodes, payment PINs, or sensitive documents to arrange an enquiry.",
+          "For women seeking female-for-female companionship, see our ",
+        ],
+        link: {
+          href: "/services/lesbian-companion-service",
+          label: "Lesbian Companion Service",
+        },
+      },
     ],
   },
 ];

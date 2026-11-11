@@ -106,7 +106,7 @@ export default function HindiHomePage() {
         <h2 className="section-title">
           Hum Kya Service Dete Hain
         </h2>
-        {services.map((s) => {
+        {services.filter((s) => s.hindiPage !== false).map((s) => {
           const hindi = {
             "gigolo-service": "Gigolo Service – Asli aur Verified",
             "playboy-service": "Playboy Service – Premium aur Discreet",

@@ -12,7 +12,7 @@ export function GET() {
   const items = [];
 
   // Service hub pages first
-  for (const s of services) {
+  for (const s of services.filter((service) => service.cityPages !== false)) {
     items.push({
       title: `${s.name} — Verified Service Across India`,
       link: `${SITE_URL}/services/${s.slug}`,

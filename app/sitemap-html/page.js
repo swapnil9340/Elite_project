@@ -43,6 +43,11 @@ export default function HtmlSitemap() {
             <Link href="/services">All Services</Link>
           </li>
           <li>
+            <Link href="/guides/lesbian-companion-booking">
+              Lesbian and Queer Women’s Companion Booking Guide
+            </Link>
+          </li>
+          <li>
             <Link href="/city">All Cities</Link>
           </li>
           <li>
@@ -97,13 +102,14 @@ export default function HtmlSitemap() {
 
       <section className="section">
         <h2>
-          City × Service Combinations ({cities.length * services.length})
+          City × Service Combinations (
+          {cities.length * services.filter((s) => s.cityPages !== false).length})
         </h2>
         {cities.map((c) => (
           <div key={c.slug} style={{ marginBottom: 24 }}>
             <h3>{c.name}</h3>
             <ul className="feature-list">
-              {services.map((s) => (
+              {services.filter((s) => s.cityPages !== false).map((s) => (
                 <li key={s.slug}>
                   <Link href={`/city/${c.slug}/${s.slug}`}>
                     {s.name} in {c.name} – Verified &amp; Discreet
