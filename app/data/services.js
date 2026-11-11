@@ -64,6 +64,24 @@ export const services = [
     ],
   },
   {
+    slug: "vip-male-companion",
+    name: "VIP Male Companion",
+    h1: "VIP Male Companion Service in India — Premium, Discreet Booking",
+    intro:
+      "Safe Companion India offers premium male companion bookings for women seeking a VIP or high-profile companion for formal events, dinners, travel, and social occasions. Request current profile availability and a transparent quote; options and rates depend on your city, date, and chosen profile.",
+    keywords: [
+      "VIP male companion India",
+      "VIP male companion for women",
+      "high-profile male companion India",
+      "premium male companion India",
+      "VIP male escort for women",
+      "VIP event companion India",
+      "executive event companion India",
+      "premium companion booking India",
+      "high-profile companion service",
+    ],
+  },
+  {
     slug: "boyfriend-on-rent",
     name: "Boyfriend on Rent",
     h1: "Boyfriend on Rent in India — Verified & Discreet",
