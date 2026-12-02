@@ -27,8 +27,8 @@ export function generateMetadata({ params }) {
 
   const featured = getFeaturedCitySeo(city.slug);
   const featuredService = featured?.perService?.[service.slug];
-  const title = `${service.name} in ${city.name} | Safe Companion India`;
-  const description = `Information about ${service.name.toLowerCase()} in ${city.name}, ${city.state}. Contact us to confirm current availability, pricing, and terms.`;
+  const title = `${service.name} in ${city.name} | Availability & Enquiry Info`;
+  const description = `Considering ${service.name.toLowerCase()} in ${city.name}? Find enquiry details and questions to ask about availability, total pricing, terms, and personal safety.`;
 
   return {
     title,
