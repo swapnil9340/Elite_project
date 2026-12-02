@@ -22,7 +22,7 @@ export const metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
     default:
-      "Safe Companion India | Genuine Male Escort Service – No Hidden Charges",
+      "Safe Companion India | Adult Companionship Information",
     template: "%s | Safe Companion India",
   },
   description:
@@ -244,7 +244,7 @@ export default function RootLayout({ children }) {
                   </li>
                 </ul>
                 <p className="footer-availability">
-                  Available 24/7 · Discreet &amp; Confidential
+                  Contact us for current availability
                 </p>
               </div>
 
@@ -314,7 +314,7 @@ export default function RootLayout({ children }) {
                   month: "long",
                   year: "numeric",
                 })}
-                {" "}· Verified content
+                
               </p>
             </div>
           </div>
