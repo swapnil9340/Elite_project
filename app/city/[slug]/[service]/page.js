@@ -110,25 +110,6 @@ export default function CityServicePage({ params }) {
     url: `${SITE_URL}/city/${city.slug}/${service.slug}`,
   };
 
-  // Star ratings handled via LocalBusiness schema (Google-approved type for aggregateRating).
-  const localBusinessJsonLd = {
-    "@context": "https://schema.org",
-    "@type": "LocalBusiness",
-    "@id": `${SITE_URL}/city/${city.slug}/${service.slug}#localbusiness`,
-    name: `Safe Companion India — ${service.name} in ${city.name}`,
-    image: `${SITE_URL}/og-image.jpg`,
-    url: `${SITE_URL}/city/${city.slug}/${service.slug}`,
-    telephone: "+91-8839247620",
-    priceRange: "₹₹",
-    description: intro,
-    address: {
-      "@type": "PostalAddress",
-      addressLocality: city.name,
-      addressRegion: city.state,
-      addressCountry: "IN",
-    },
-  };
-
   // Speakable schema — voice assistants (Google Assistant) read these sections aloud
   const speakableJsonLd = {
     "@context": "https://schema.org",
