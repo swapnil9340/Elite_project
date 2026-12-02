@@ -170,12 +170,12 @@ export default function CityServicePage({ params }) {
 
       <section className="hero">
         <p className="eyebrow">{city.name} · {city.state} · {profile.nick}</p>
-        <h1>{service.name} in {city.name} — Verified, Discreet &amp; No Hidden Charges</h1>
+        <h1>{service.name} in {city.name}</h1>
         <p className="hero-copy">{intro}</p>
 
         <div className="hero-actions">
           <a className="button primary" href={whatsappLink} target="_blank" rel="noreferrer">
-            💬 WhatsApp – Book {service.name} in {city.name}
+            💬 Ask About Availability
           </a>
           <a className="button secondary" href={telegramLink} target="_blank" rel="noreferrer">
             ✈️ Telegram
