@@ -42,6 +42,7 @@ export default function sitemap({ id }) {
       { url: `${SITE_URL}/contact`, lastModified, changeFrequency: "monthly", priority: 0.9 },
       { url: `${SITE_URL}/services`, lastModified, changeFrequency: "weekly", priority: 0.9 },
       { url: `${SITE_URL}/guides/lesbian-companion-booking`, lastModified, changeFrequency: "monthly", priority: 0.75 },
+      { url: `${SITE_URL}/guides/consent-privacy-and-personal-safety`, lastModified, changeFrequency: "monthly", priority: 0.75 },
       { url: `${SITE_URL}/city`, lastModified, changeFrequency: "weekly", priority: 0.9 },
       { url: `${SITE_URL}/blog`, lastModified, changeFrequency: "weekly", priority: 0.9 },
       { url: `${SITE_URL}/join`, lastModified, changeFrequency: "weekly", priority: 0.95 },
