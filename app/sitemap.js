@@ -119,7 +119,7 @@ export default function sitemap({ id }) {
   }
 
   if (id === 4) {
-    return posts.map((p) => ({
+    return posts.filter((p) => !p.isCityBlog && !p.isCityServiceBlog).map((p) => ({
       url: `${SITE_URL}/blog/${p.slug}`,
       lastModified: new Date(p.date),
       changeFrequency: "monthly",
