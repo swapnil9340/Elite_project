@@ -18,6 +18,7 @@ export function generateMetadata({ params }) {
   return {
     title: `${post.title} | Safe Companion India Blog`,
     description: post.excerpt,
+    ...(post.isCityBlog || post.isCityServiceBlog ? { robots: { index: false, follow: true } } : {}),
     keywords: post.keywords,
     alternates: { canonical: `/blog/${post.slug}` },
     openGraph: {
