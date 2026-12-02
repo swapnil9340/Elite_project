@@ -4,9 +4,9 @@ const SITE_URL = "https://www.safecompanion.in";
 
 export const metadata = {
   title:
-    "About Safe Companion India — India's Most Trusted Verified Male Companion Platform",
+    "About Safe Companion India",
   description:
-    "Learn about Safe Companion India — our mission, verification process, team, values and commitment to safe, transparent companion service across 40+ Indian cities.",
+    "Learn about Safe Companion India, its published information, contact options, and privacy and safety guidance.",
   keywords: [
     "about safe companion India",
     "trusted male companion India",
@@ -17,7 +17,7 @@ export const metadata = {
   openGraph: {
     title: "About Safe Companion India",
     description:
-      "India's most trusted verified male companion platform — discreet, transparent, no hidden charges.",
+      "Information about adult companionship enquiries and how to contact the team.",
     url: `${SITE_URL}/about`,
     type: "website",
   },
@@ -31,11 +31,10 @@ const aboutJsonLd = {
   mainEntity: {
     "@type": "Organization",
     name: "Safe Companion India",
-    foundingDate: "2018",
     url: SITE_URL,
     logo: `${SITE_URL}/icon.svg`,
     description:
-      "India's most trusted verified male companion platform serving 40+ cities with transparent pricing and complete discretion.",
+      "Information about adult companionship enquiries in selected Indian cities.",
     areaServed: "IN",
     sameAs: [],
   },
@@ -57,11 +56,7 @@ export default function AboutPage() {
         <p className="eyebrow">About Us</p>
         <h1>About Safe Companion India</h1>
         <p className="hero-copy">
-          Safe Companion India is the country's most trusted verified male
-          companion platform. Since 2018, we've connected thousands of women
-          across 40+ Indian cities with discreet, professional companions for
-          events, travel, dinners and personal time — always with transparent
-          pricing and zero hidden charges.
+          Safe Companion India publishes information for adults considering companionship enquiries. Contact the team to confirm current availability, pricing, and terms before making a decision.
         </p>
       </section>
 
@@ -87,66 +82,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section className="section">
-        <h2>Our Verification Process</h2>
-        <div className="step-card">
-          <strong>Step 1 — Identity Check</strong>
-          <p>
-            Every companion submits ID for verification. We confirm
-            identity, age, and address.
-          </p>
-        </div>
-        <div className="step-card">
-          <strong>Step 2 — Photo Verification</strong>
-          <p>
-            We require recent clear photos that match the live person. Random
-            video verification calls are conducted.
-          </p>
-        </div>
-        <div className="step-card">
-          <strong>Step 3 — Interview &amp; Training</strong>
-          <p>
-            A telephonic interview assesses communication skills, professional
-            attitude, and fit for our platform.
-          </p>
-        </div>
-        <div className="step-card">
-          <strong>Step 4 — Background Check</strong>
-          <p>
-            Past complaints and behavioral history are reviewed before
-            approval.
-          </p>
-        </div>
-        <div className="step-card">
-          <strong>Step 5 — Ongoing Quality Monitoring</strong>
-          <p>
-            Client feedback after every booking. Any companion with repeated
-            negative reviews is permanently removed.
-          </p>
-        </div>
-      </section>
 
-      <section className="section">
-        <h2>By The Numbers</h2>
-        <div className="hero-stats">
-          <div className="stat-card">
-            <span>2018</span>
-            <p>Founded</p>
-          </div>
-          <div className="stat-card">
-            <span>40+</span>
-            <p>Cities Active</p>
-          </div>
-          <div className="stat-card">
-            <span>10,000+</span>
-            <p>Bookings Completed</p>
-          </div>
-          <div className="stat-card">
-            <span>4.9 / 5</span>
-            <p>Average Rating</p>
-          </div>
-        </div>
-      </section>
 
       <section className="section">
         <h2>Get In Touch</h2>

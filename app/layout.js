@@ -22,111 +22,11 @@ export const metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
     default:
-      "Safe Companion India | Genuine Male Escort Service – No Hidden Charges",
+      "Safe Companion India | Adult Companionship Information",
     template: "%s | Safe Companion India",
   },
   description:
-    "Safe Companion India offers a genuine, verified male escort & companion service across 50+ Indian cities including Bhopal, Indore, Mumbai, Delhi, Bangalore, Hyderabad, Pune, Kolkata & Chennai. 100% transparent pricing, no hidden charges, discreet bookings on WhatsApp.",
-  keywords: [
-    // Brand
-    "safe companion",
-    "safe companion India",
-    "safecompanion.in",
-
-    // Core service keywords (English)
-    "male escort service India",
-    "male escort for women",
-    "male escort for ladies",
-    "male companion service",
-    "male companion for women",
-    "genuine gigolo service",
-    "gigolo service India",
-    "gigolo near me",
-    "gigolo job India",
-    "gigolo job apply",
-    "playboy service India",
-    "playboy job India",
-    "playboy job apply online",
-    "callboy service",
-    "callboy job",
-    "callboy service India",
-    "male callboy",
-    "male escort job",
-    "male model escort",
-    "handsome male companion",
-    "boyfriend on rent",
-    "rent a boyfriend India",
-    "male friendship club",
-    "male friend for ladies",
-    "male dating service",
-    "paid male companion",
-    "high profile male escort",
-    "VIP male companion",
-    "verified male companion",
-    "no hidden charges escort",
-    "discreet companion booking",
-    "WhatsApp companion booking",
-    "ladies companion service",
-    "female friendly escort",
-    "service for housewife",
-    "service for working women",
-    "service for college girls",
-    "service for divorcee women",
-
-    // Hindi / Hinglish keywords
-    "ladkiyon ke liye male companion",
-    "ladies ke liye playboy service",
-    "female ke liye gigolo",
-    "male escort ladkiyon ke liye",
-    "callboy ki jarurat hai",
-    "playboy chahiye",
-    "gigolo kaise bane",
-    "playboy kaise bane",
-    "callboy job hindi",
-    "ladkiyo ko khush karne wala",
-    "handsome ladka chahiye",
-    "ladies service India",
-    "mahilaon ke liye sathi",
-
-    // City + service combos
-    "Bhopal male escort",
-    "Bhopal gigolo service",
-    "Bhopal playboy job",
-    "Indore male companion",
-    "Indore gigolo service",
-    "Indore callboy",
-    "Mumbai male escort service",
-    "Mumbai gigolo",
-    "Mumbai playboy service",
-    "Mumbai callboy job",
-    "Delhi gigolo",
-    "Delhi male escort",
-    "Delhi playboy job",
-    "Delhi NCR callboy",
-    "Bangalore male companion",
-    "Bangalore gigolo service",
-    "Bangalore playboy",
-    "Hyderabad escort",
-    "Hyderabad gigolo",
-    "Hyderabad playboy job",
-    "Pune male companion",
-    "Pune gigolo service",
-    "Pune callboy",
-    "Kolkata gigolo service",
-    "Kolkata male escort",
-    "Kolkata playboy",
-    "Chennai male escort",
-    "Chennai gigolo",
-    "Ahmedabad gigolo",
-    "Ahmedabad playboy",
-    "Jaipur male companion",
-    "Jaipur gigolo service",
-    "Lucknow callboy",
-    "Lucknow playboy",
-    "Chandigarh male escort",
-    "Surat gigolo",
-    "Nagpur callboy",
-  ],
+    "Safe Companion India shares information about adult companionship enquiries in selected Indian cities. Contact the team to confirm current availability, pricing, and terms.",
   authors: [{ name: "Safe Companion India" }],
   creator: "Safe Companion India",
   publisher: "Safe Companion India",
@@ -156,7 +56,7 @@ export const metadata = {
     title:
       "Safe Companion India | Genuine Male Escort Service – No Hidden Charges",
     description:
-      "Genuine, verified male companion service for women across 50+ Indian cities. Transparent pricing, zero hidden charges. Book discreetly on WhatsApp 24/7.",
+      "Information about adult companionship enquiries in selected Indian cities. Contact the team to confirm current availability and terms.",
     images: [
       {
         url: "/og-image.jpg",
@@ -170,7 +70,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Safe Companion India | Genuine Male Companion Service",
     description:
-      "Verified male escort & companion service across 50+ Indian cities. Transparent rates, no hidden charges. Book on WhatsApp.",
+      "Information about adult companionship enquiries in selected Indian cities. Contact the team to confirm current availability and terms.",
     images: ["/og-image.jpg"],
   },
   verification: {
@@ -210,8 +110,7 @@ const organizationJsonLd = {
   logo: `${SITE_URL}/icon.svg`,
   image: `${SITE_URL}/icon.svg`,
   description:
-    "India's most trusted verified male escort and companion service across 50+ Indian cities with transparent pricing and zero hidden charges. Established 2018.",
-  foundingDate: "2018",
+    "Information about adult companionship enquiries in selected cities in India.",
   email: "contact@safecompanion.in",
   contactPoint: [
     {
@@ -220,7 +119,6 @@ const organizationJsonLd = {
       contactType: "customer service",
       areaServed: "IN",
       availableLanguage: ["English", "Hindi"],
-      contactOption: "TollFree",
     },
     {
       "@type": "ContactPoint",
@@ -229,15 +127,6 @@ const organizationJsonLd = {
       areaServed: "IN",
       availableLanguage: ["English", "Hindi"],
     },
-  ],
-  // sameAs lets Google verify brand identity across the web (E-E-A-T signal).
-  // These are placeholder URLs — update with your real social profiles when created.
-  sameAs: [
-    "https://t.me/safecampanion",
-    "https://wa.me/918839247620",
-    "https://www.instagram.com/safecompanionindia",
-    "https://www.facebook.com/safecompanionindia",
-    "https://twitter.com/safecompanionin",
   ],
   areaServed: {
     "@type": "Country",
@@ -253,60 +142,6 @@ const organizationJsonLd = {
     "Event Companion",
     "Travel Companion",
   ],
-};
-
-const localBusinessJsonLd = {
-  "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "@id": `${SITE_URL}/#localbusiness`,
-  name: "Safe Companion India",
-  image: `${SITE_URL}/og-image.jpg`,
-  url: SITE_URL,
-  telephone: "+91-8839247620",
-  priceRange: "₹₹",
-  description:
-    "Verified male companion service for women across India – Bhopal, Indore, Mumbai, Delhi, Bangalore and 45+ more cities.",
-  address: {
-    "@type": "PostalAddress",
-    addressCountry: "IN",
-    addressRegion: "India",
-  },
-  areaServed: [
-    "Bhopal",
-    "Indore",
-    "Mumbai",
-    "Delhi",
-    "Bangalore",
-    "Hyderabad",
-    "Pune",
-    "Ahmedabad",
-    "Kolkata",
-    "Chennai",
-    "Jaipur",
-    "Lucknow",
-    "Chandigarh",
-    "Surat",
-    "Nagpur",
-  ],
-  aggregateRating: {
-    "@type": "AggregateRating",
-    ratingValue: "4.9",
-    reviewCount: "248",
-  },
-  openingHoursSpecification: {
-    "@type": "OpeningHoursSpecification",
-    dayOfWeek: [
-      "Monday",
-      "Tuesday",
-      "Wednesday",
-      "Thursday",
-      "Friday",
-      "Saturday",
-      "Sunday",
-    ],
-    opens: "00:00",
-    closes: "23:59",
-  },
 };
 
 const websiteJsonLd = {
@@ -367,10 +202,6 @@ export default function RootLayout({ children }) {
         />
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessJsonLd) }}
-        />
-        <script
-          type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteJsonLd) }}
         />
       </head>
@@ -385,7 +216,7 @@ export default function RootLayout({ children }) {
               <div className="footer-section footer-brand">
                 <h3>Safe Companion India</h3>
                 <p>
-                  Genuine male companion service across 50+ Indian cities. No
+                  Genuine male companion service across selected cities in India. No
                   hidden charges, transparent pricing, fully discreet bookings.
                 </p>
                 <ul className="footer-contact">
@@ -413,7 +244,7 @@ export default function RootLayout({ children }) {
                   </li>
                 </ul>
                 <p className="footer-availability">
-                  Available 24/7 · Discreet &amp; Confidential
+                  Contact us for current availability
                 </p>
               </div>
 
@@ -483,7 +314,7 @@ export default function RootLayout({ children }) {
                   month: "long",
                   year: "numeric",
                 })}
-                {" "}· Verified content
+                
               </p>
             </div>
           </div>

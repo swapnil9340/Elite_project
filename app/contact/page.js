@@ -4,9 +4,9 @@ import ContactForm from "../components/ContactForm";
 const SITE_URL = "https://www.safecompanion.in";
 
 export const metadata = {
-  title: "Contact Safe Companion India | Book Discreet Companion on WhatsApp",
+  title: "Contact Safe Companion India",
   description:
-    "Contact Safe Companion India for verified male companion bookings across 50+ Indian cities. Send your booking request via the form or chat directly on WhatsApp – fast reply, transparent pricing, zero hidden charges.",
+    "Contact Safe Companion India to ask about current availability, pricing, and terms for adult companionship enquiries.",
   keywords: [
     "contact safe companion",
     "book male companion India",
@@ -31,7 +31,7 @@ export const metadata = {
   openGraph: {
     title: "Contact Safe Companion India | Book on WhatsApp",
     description:
-      "Send your booking request to Safe Companion India. Verified male companion service across 50+ cities. Fast WhatsApp reply.",
+      "Send your booking request to Safe Companion India. Ask about current availability, pricing, and terms.",
     url: `${SITE_URL}/contact`,
     type: "website",
   },
@@ -39,7 +39,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Contact Safe Companion India",
     description:
-      "Book a verified male companion across 50+ Indian cities. WhatsApp chat available 24/7.",
+      "Contact the team to ask about current availability and terms.",
   },
 };
 

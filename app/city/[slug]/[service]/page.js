@@ -27,32 +27,12 @@ export function generateMetadata({ params }) {
 
   const featured = getFeaturedCitySeo(city.slug);
   const featuredService = featured?.perService?.[service.slug];
-  const title = `Best ${service.name} in ${city.name} | Top Verified, Discreet – Safe Companion India`;
-  const description = `Best ${service.name.toLowerCase()} in ${city.name}, ${city.state} — top verified options. ${service.intro} No hidden charges, instant WhatsApp & Telegram booking.`;
+  const title = `${service.name} in ${city.name} | Safe Companion India`;
+  const description = `Information about ${service.name.toLowerCase()} in ${city.name}. Ask about current availability, full pricing, eligibility, privacy, and safety terms before making an enquiry.`;
 
   return {
     title,
     description,
-    keywords: [
-      ...(featuredService?.extraKeywords || []),
-      ...(featured?.extraKeywords || []),
-      `best ${service.name.toLowerCase()} in ${city.name}`,
-      `top ${service.name.toLowerCase()} ${city.name}`,
-      `best male service in ${city.name}`,
-      `${service.name} in ${city.name}`,
-      `${city.name} ${service.name.toLowerCase()}`,
-      `${service.name.toLowerCase()} ${city.name}`,
-      `${service.name.toLowerCase()} near me ${city.name}`,
-      `book ${service.name.toLowerCase()} ${city.name}`,
-      `${city.name} ${service.name.toLowerCase()} contact`,
-      `${city.name} ${service.name.toLowerCase()} number`,
-      `${city.name} ${service.name.toLowerCase()} for ladies`,
-      `${city.name} ${service.name.toLowerCase()} for women`,
-      `cheap ${service.name.toLowerCase()} ${city.name}`,
-      `verified ${service.name.toLowerCase()} ${city.name}`,
-      `online ${service.name.toLowerCase()} booking ${city.name}`,
-      ...service.keywords,
-    ],
     alternates: { canonical: `/city/${city.slug}/${service.slug}` },
     openGraph: {
       title,
@@ -70,7 +50,7 @@ export default function CityServicePage({ params }) {
   if (!city || !service || service.cityPages === false) notFound();
 
   const content = buildPageContent(city, service);
-  const { profile, intro, whyUs, pricing, booking, safety, testimonials } = content;
+  const { profile, intro, whyUs, pricing, booking, safety } = content;
   const featured = getFeaturedCitySeo(city.slug);
   const featuredService = featured?.perService?.[service.slug];
 
@@ -110,83 +90,6 @@ export default function CityServicePage({ params }) {
     url: `${SITE_URL}/city/${city.slug}/${service.slug}`,
   };
 
-  // Star ratings handled via LocalBusiness schema (Google-approved type for aggregateRating).
-  const localBusinessJsonLd = {
-    "@context": "https://schema.org",
-    "@type": "LocalBusiness",
-    "@id": `${SITE_URL}/city/${city.slug}/${service.slug}#localbusiness`,
-    name: `Safe Companion India — ${service.name} in ${city.name}`,
-    image: `${SITE_URL}/og-image.jpg`,
-    url: `${SITE_URL}/city/${city.slug}/${service.slug}`,
-    telephone: "+91-8839247620",
-    priceRange: "₹₹",
-    description: intro,
-    address: {
-      "@type": "PostalAddress",
-      addressLocality: city.name,
-      addressRegion: city.state,
-      addressCountry: "IN",
-    },
-    aggregateRating: {
-      "@type": "AggregateRating",
-      ratingValue: "4.9",
-      reviewCount: String(40 + ((city.slug.length + service.slug.length) * 7) % 90),
-      bestRating: "5",
-      worstRating: "1",
-    },
-  };
-
-  // HowTo schema — Google shows numbered steps in SERP for high CTR
-  const howToJsonLd = {
-    "@context": "https://schema.org",
-    "@type": "HowTo",
-    name: `How to Book ${service.name} in ${city.name}`,
-    description: `Step-by-step guide to book a verified ${service.name.toLowerCase()} in ${city.name}, ${city.state}.`,
-    totalTime: "PT15M",
-    estimatedCost: {
-      "@type": "MonetaryAmount",
-      currency: "INR",
-      value: "15000",
-    },
-    supply: [
-      { "@type": "HowToSupply", name: "WhatsApp / Telegram on phone" },
-    ],
-    tool: [{ "@type": "HowToTool", name: "Smartphone with internet" }],
-    step: [
-      {
-        "@type": "HowToStep",
-        position: 1,
-        name: "Contact via WhatsApp or Telegram",
-        text: `Send a message with your ${city.name} area, preferred date, and ${service.name.toLowerCase()} requirement.`,
-        url: `${SITE_URL}/city/${city.slug}/${service.slug}#connect`,
-      },
-      {
-        "@type": "HowToStep",
-        position: 2,
-        name: "Receive verified profiles",
-        text: `Within 10 minutes, you receive 3-5 verified ${service.name.toLowerCase()} profiles matching your ${city.name} preferences.`,
-      },
-      {
-        "@type": "HowToStep",
-        position: 3,
-        name: "Choose and confirm",
-        text: `Select your preferred match, confirm time and venue in ${city.name}. No advance payment required.`,
-      },
-      {
-        "@type": "HowToStep",
-        position: 4,
-        name: "Meet at agreed venue",
-        text: `Companion arrives at your selected ${city.name} venue at the agreed time.`,
-      },
-      {
-        "@type": "HowToStep",
-        position: 5,
-        name: "Pay after the service",
-        text: "Pay the full amount in cash or UPI to the companion once the service is completed — no advance required.",
-      },
-    ],
-  };
-
   // Speakable schema — voice assistants (Google Assistant) read these sections aloud
   const speakableJsonLd = {
     "@context": "https://schema.org",
@@ -219,14 +122,6 @@ export default function CityServicePage({ params }) {
         name: `Is the ${service.name.toLowerCase()} service in ${city.name} safe and discreet?`,
         acceptedAnswer: { "@type": "Answer", text: safety },
       },
-      {
-        "@type": "Question",
-        name: `Which areas of ${city.name} do you cover?`,
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: `We cover all major areas of ${city.name} including ${profile.areas.join(", ")}. Meetings can be arranged at hotels like ${profile.hotels[0]}, ${profile.hotels[1] || profile.hotels[0]}, or any neutral venue you prefer.`,
-        },
-      },
       ...(featured?.faqs || []).map((f) => ({
         "@type": "Question",
         name: f.q,
@@ -244,8 +139,6 @@ export default function CityServicePage({ params }) {
     <main className="page-shell loaded">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceJsonLd) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessJsonLd) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howToJsonLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(speakableJsonLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
 
@@ -257,12 +150,12 @@ export default function CityServicePage({ params }) {
 
       <section className="hero">
         <p className="eyebrow">{city.name} · {city.state} · {profile.nick}</p>
-        <h1>{service.name} in {city.name} — Verified, Discreet &amp; No Hidden Charges</h1>
+        <h1>{service.name} in {city.name}</h1>
         <p className="hero-copy">{intro}</p>
 
         <div className="hero-actions">
           <a className="button primary" href={whatsappLink} target="_blank" rel="noreferrer">
-            💬 WhatsApp – Book {service.name} in {city.name}
+            💬 Ask About Availability
           </a>
           <a className="button secondary" href={telegramLink} target="_blank" rel="noreferrer">
             ✈️ Telegram
@@ -340,37 +233,7 @@ export default function CityServicePage({ params }) {
         <p>{safety}</p>
       </section>
 
-      <section className="section cities-section">
-        <h2>{city.name} Coverage Areas</h2>
-        <p>
-          Our {service.name.toLowerCase()} bookings cover the full {city.name}{" "}
-          metropolitan area. Common meeting points include neighborhoods like{" "}
-          {profile.areas.slice(0, 4).join(", ")}, and venues such as{" "}
-          {profile.hotels[0]} and {profile.hotels[1] || profile.hotels[0]}.
-          Iconic spots like {profile.landmarks[0]} and {profile.landmarks[1] || profile.landmarks[0]}{" "}
-          are popular pre-meeting public-meet locations.
-        </p>
-        <div className="cities-grid">
-          {profile.areas.map((a) => (
-            <span key={a} className="city-badge">{a}</span>
-          ))}
-        </div>
-      </section>
 
-      <section id="testimonials" className="section testimonials-section">
-        <h2 className="section-title">What {city.name} Clients Say About Our {service.name}</h2>
-        <div className="testimonial-grid">
-          {testimonials.map((t, i) => (
-            <div key={i} className="testimonial-card">
-              <div className="stars">★★★★★</div>
-              <p className="quote">&quot;{t.quote}&quot;</p>
-              <p className="author">
-                {t.name}, {t.age} · {t.role} · {city.name}
-              </p>
-            </div>
-          ))}
-        </div>
-      </section>
 
       <section id="connect" className="section connect-section">
         <h2 className="section-title">Connect for {service.name} in {city.name}</h2>
@@ -407,14 +270,6 @@ export default function CityServicePage({ params }) {
           <details className="faq-item">
             <summary>Is the service safe and discreet in {city.name}?</summary>
             <p>{safety}</p>
-          </details>
-          <details className="faq-item">
-            <summary>Which areas of {city.name} do you cover?</summary>
-            <p>
-              We cover all major areas of {city.name} including{" "}
-              {profile.areas.join(", ")}. Meetings can be arranged at premium
-              hotels like {profile.hotels[0]} and {profile.hotels[1] || profile.hotels[0]}, or any neutral venue you prefer.
-            </p>
           </details>
         </div>
       </section>
