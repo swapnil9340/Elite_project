@@ -27,8 +27,8 @@ export function generateMetadata({ params }) {
 
   const featured = getFeaturedCitySeo(city.slug);
   const featuredService = featured?.perService?.[service.slug];
-  const title = `Best ${service.name} in ${city.name} | Top Verified, Discreet – Safe Companion India`;
-  const description = `Best ${service.name.toLowerCase()} in ${city.name}, ${city.state} — top verified options. ${service.intro} No hidden charges, instant WhatsApp & Telegram booking.`;
+  const title = `${service.name} in ${city.name} | Safe Companion India`;
+  const description = `Information about ${service.name.toLowerCase()} in ${city.name}, ${city.state}. Contact us to confirm current availability, pricing, and terms.`;
 
   return {
     title,
@@ -142,14 +142,6 @@ export default function CityServicePage({ params }) {
         name: `Is the ${service.name.toLowerCase()} service in ${city.name} safe and discreet?`,
         acceptedAnswer: { "@type": "Answer", text: safety },
       },
-      {
-        "@type": "Question",
-        name: `Which areas of ${city.name} do you cover?`,
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: `We cover all major areas of ${city.name} including ${profile.areas.join(", ")}. Meetings can be arranged at hotels like ${profile.hotels[0]}, ${profile.hotels[1] || profile.hotels[0]}, or any neutral venue you prefer.`,
-        },
-      },
       ...(featured?.faqs || []).map((f) => ({
         "@type": "Question",
         name: f.q,
@@ -261,37 +253,7 @@ export default function CityServicePage({ params }) {
         <p>{safety}</p>
       </section>
 
-      <section className="section cities-section">
-        <h2>{city.name} Coverage Areas</h2>
-        <p>
-          Our {service.name.toLowerCase()} bookings cover the full {city.name}{" "}
-          metropolitan area. Common meeting points include neighborhoods like{" "}
-          {profile.areas.slice(0, 4).join(", ")}, and venues such as{" "}
-          {profile.hotels[0]} and {profile.hotels[1] || profile.hotels[0]}.
-          Iconic spots like {profile.landmarks[0]} and {profile.landmarks[1] || profile.landmarks[0]}{" "}
-          are popular pre-meeting public-meet locations.
-        </p>
-        <div className="cities-grid">
-          {profile.areas.map((a) => (
-            <span key={a} className="city-badge">{a}</span>
-          ))}
-        </div>
-      </section>
 
-      <section id="testimonials" className="section testimonials-section">
-        <h2 className="section-title">What {city.name} Clients Say About Our {service.name}</h2>
-        <div className="testimonial-grid">
-          {testimonials.map((t, i) => (
-            <div key={i} className="testimonial-card">
-              <div className="stars">★★★★★</div>
-              <p className="quote">&quot;{t.quote}&quot;</p>
-              <p className="author">
-                {t.name}, {t.age} · {t.role} · {city.name}
-              </p>
-            </div>
-          ))}
-        </div>
-      </section>
 
       <section id="connect" className="section connect-section">
         <h2 className="section-title">Connect for {service.name} in {city.name}</h2>
