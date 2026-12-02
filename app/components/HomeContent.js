@@ -26,22 +26,10 @@ export default function HomeContent() {
             Genuine Male Companion Service
           </p>
           <h1 className="animate-slide-up">
-            Book a Discreet Male Companion Across India — Zero Hidden Charges
+            Adult Companionship Enquiries in Selected Indian Cities
           </h1>
           <p className="hero-copy animate-fade-in-delay">
-            Safe Companion India offers an authentic male companion service for
-            women seeking genuine companionship. Available in{" "}
-            <span className="highlight-city">Bhopal</span>,{" "}
-            <span className="highlight-city">Indore</span>,{" "}
-            <span className="highlight-city">Mumbai</span>,{" "}
-            <span className="highlight-city">Delhi</span>,{" "}
-            <span className="highlight-city">Bangalore</span>,{" "}
-            <span className="highlight-city">Hyderabad</span>,{" "}
-            <span className="highlight-city">Pune</span>,{" "}
-            <span className="highlight-city">Ahmedabad</span>,{" "}
-            <span className="highlight-city">Kolkata</span>,{" "}
-            <span className="highlight-city">Chennai</span>, and 40+ cities. No
-            hidden charges. Transparent rates. Real service.
+            Safe Companion India provides information for adults considering companionship enquiries. Contact the team to confirm whether a service is currently available in your city, and ask for written details about pricing, terms, and safety before making a decision.
           </p>
 
           <div className="hero-actions animate-bounce-in">
@@ -61,20 +49,6 @@ export default function HomeContent() {
           </div>
         </div>
 
-        <div className="hero-stats">
-          <div className="stat-card">
-            <span>50+ Cities</span>
-            <p>All India Coverage</p>
-          </div>
-          <div className="stat-card">
-            <span>No Extra Fees</span>
-            <p>Transparent Pricing</p>
-          </div>
-          <div className="stat-card">
-            <span>100% Genuine</span>
-            <p>Real Service</p>
-          </div>
-        </div>
       </section>
 
       <section id="services" className="section service-grid">
@@ -138,20 +112,13 @@ export default function HomeContent() {
         <div className="feature-panel">
           <h2>Why Choose Safe Companion India — Genuine &amp; Trustworthy</h2>
           <p>
-            Safe Companion India is a verified male companion service active
-            across 50+ Indian cities. Transparent pricing, no hidden charges,
-            real service. We are discreet, professional, and committed to
-            genuine companionship.
+            Safe Companion India publishes information about adult companionship enquiries. Availability and arrangements vary, so confirm the details directly before proceeding.
           </p>
           <ul className="feature-list">
-            <li>✓ Zero Hidden Charges — What You Quote Is What You Pay</li>
-            <li>✓ 100% Genuine Service Across All India</li>
-            <li>
-              ✓ Available in Bhopal, Indore, Mumbai, Delhi, Bangalore, and 40+
-              cities
-            </li>
-            <li>✓ Discreet, Professional, Trustworthy</li>
-            <li>✓ 24/7 WhatsApp Support with Instant Replies</li>
+            <li>✓ Ask for written pricing and cancellation terms</li>
+            <li>✓ Confirm current availability before making plans</li>
+            <li>✓ Review privacy and safety information</li>
+            <li>✓ Proceed only when all adults freely consent</li>
           </ul>
         </div>
         <div className="feature-panel steps-panel" id="how-it-works">
@@ -180,96 +147,6 @@ export default function HomeContent() {
         </div>
       </section>
 
-      <section id="testimonials" className="section testimonials-section">
-        <h2 className="section-title animate-fade-in">What Our Clients Say</h2>
-        <p className="section-subtitle animate-fade-in-delay">
-          Real reviews from satisfied clients across India
-        </p>
-        <div className="testimonial-grid">
-          <div className="testimonial-card">
-            <div className="stars">★★★★★</div>
-            <p className="quote">
-              &quot;Amazing experience! The service was genuine and exactly as
-              described. No hidden charges, very professional and discreet.
-              Highly recommend for anyone in Delhi.&quot;
-            </p>
-            <p className="author">Priya S., Delhi</p>
-          </div>
-          <div className="testimonial-card">
-            <div className="stars">★★★★★</div>
-            <p className="quote">
-              &quot;Booked for an event in Mumbai. My companion was charming,
-              well-mannered, and made the evening perfect. Transparent pricing,
-              no surprises. Will book again!&quot;
-            </p>
-            <p className="author">Anjali M., Mumbai</p>
-          </div>
-          <div className="testimonial-card">
-            <div className="stars">★★★★★</div>
-            <p className="quote">
-              &quot;First time trying this service in Bangalore. Was nervous but
-              the team was very professional. Genuine service, no extra
-              charges. Felt safe and respected.&quot;
-            </p>
-            <p className="author">Kavita R., Bangalore</p>
-          </div>
-          <div className="testimonial-card">
-            <div className="stars">★★★★★</div>
-            <p className="quote">
-              &quot;Outstanding companion service in Pune. Very discreet,
-              professional, and the pricing was exactly as quoted. No hidden
-              fees whatsoever. Great experience!&quot;
-            </p>
-            <p className="author">Sneha K., Pune</p>
-          </div>
-          <div className="testimonial-card">
-            <div className="stars">★★★★★</div>
-            <p className="quote">
-              &quot;As a guy looking for genuine companionship, I found this
-              service to be authentic and trustworthy. No scams, transparent
-              rates. Highly satisfied with the experience.&quot;
-            </p>
-            <p className="author">Rahul V., Hyderabad</p>
-          </div>
-          <div className="testimonial-card">
-            <div className="stars">★★★★★</div>
-            <p className="quote">
-              &quot;Booked in Chennai for a special occasion. The companion was
-              perfect - charming, respectful, and professional. No hidden
-              charges, genuine service. Would recommend to friends.&quot;
-            </p>
-            <p className="author">Meera L., Chennai</p>
-          </div>
-          <div className="testimonial-card">
-            <div className="stars">★★★★★</div>
-            <p className="quote">
-              &quot;Great service in Kolkata. Very discreet and professional.
-              The pricing was transparent with no extra fees. Had a wonderful
-              time and felt completely safe.&quot;
-            </p>
-            <p className="author">Rina D., Kolkata</p>
-          </div>
-          <div className="testimonial-card">
-            <div className="stars">★★★★★</div>
-            <p className="quote">
-              &quot;As a male client, I was impressed by the genuine approach.
-              No fake profiles or scams. Transparent pricing and professional
-              service. Definitely worth it.&quot;
-            </p>
-            <p className="author">Arjun P., Ahmedabad</p>
-          </div>
-          <div className="testimonial-card">
-            <div className="stars">★★★★★</div>
-            <p className="quote">
-              &quot;Booked in Jaipur for a weekend. The companion was amazing -
-              respectful, fun, and professional. No hidden charges, genuine
-              service. Had an unforgettable experience.&quot;
-            </p>
-            <p className="author">Poonam T., Jaipur</p>
-          </div>
-        </div>
-      </section>
-
       <section id="faq" className="section faq-section">
         <h2 className="section-title">Frequently Asked Questions</h2>
         <p className="section-subtitle">
@@ -288,8 +165,7 @@ export default function HomeContent() {
       <section id="connect" className="section connect-section">
         <h2 className="section-title">Connect With Us — 5 Easy Ways</h2>
         <p className="section-subtitle">
-          Choose your preferred channel. Reply within minutes, fully discreet
-          and confidential.
+          Choose your preferred channel. Use the contact options below to ask about current availability and terms.
         </p>
         <div className="connect-grid">
           <a
@@ -300,7 +176,7 @@ export default function HomeContent() {
           >
             <span className="connect-icon">💬</span>
             <strong>WhatsApp</strong>
-            <span className="connect-sub">Fastest reply · 24/7</span>
+            <span className="connect-sub">Send an enquiry</span>
           </a>
           <a
             className="connect-card telegram"
