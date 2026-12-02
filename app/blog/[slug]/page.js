@@ -53,13 +53,6 @@ export default function BlogPostPage({ params }) {
         name: "Safe Companion India Editorial",
         url: `${SITE_URL}/about`,
       },
-      {
-        "@type": "Person",
-        name: "Safe Companion Verified Editor",
-        jobTitle: "Senior Editor",
-        worksFor: { "@type": "Organization", name: "Safe Companion India" },
-        knowsAbout: post.keywords.slice(0, 5),
-      },
     ],
     publisher: {
       "@type": "Organization",
@@ -74,7 +67,6 @@ export default function BlogPostPage({ params }) {
       },
     },
     datePublished: `${post.date}T09:00:00+05:30`,
-    dateModified: new Date().toISOString(),
     mainEntityOfPage: { "@type": "WebPage", "@id": `${SITE_URL}/blog/${post.slug}` },
     keywords: post.keywords.join(", "),
     articleSection: post.category,
