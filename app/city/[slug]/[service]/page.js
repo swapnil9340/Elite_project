@@ -33,26 +33,6 @@ export function generateMetadata({ params }) {
   return {
     title,
     description,
-    keywords: [
-      ...(featuredService?.extraKeywords || []),
-      ...(featured?.extraKeywords || []),
-      `best ${service.name.toLowerCase()} in ${city.name}`,
-      `top ${service.name.toLowerCase()} ${city.name}`,
-      `best male service in ${city.name}`,
-      `${service.name} in ${city.name}`,
-      `${city.name} ${service.name.toLowerCase()}`,
-      `${service.name.toLowerCase()} ${city.name}`,
-      `${service.name.toLowerCase()} near me ${city.name}`,
-      `book ${service.name.toLowerCase()} ${city.name}`,
-      `${city.name} ${service.name.toLowerCase()} contact`,
-      `${city.name} ${service.name.toLowerCase()} number`,
-      `${city.name} ${service.name.toLowerCase()} for ladies`,
-      `${city.name} ${service.name.toLowerCase()} for women`,
-      `cheap ${service.name.toLowerCase()} ${city.name}`,
-      `verified ${service.name.toLowerCase()} ${city.name}`,
-      `online ${service.name.toLowerCase()} booking ${city.name}`,
-      ...service.keywords,
-    ],
     alternates: { canonical: `/city/${city.slug}/${service.slug}` },
     openGraph: {
       title,
@@ -70,7 +50,7 @@ export default function CityServicePage({ params }) {
   if (!city || !service || service.cityPages === false) notFound();
 
   const content = buildPageContent(city, service);
-  const { profile, intro, whyUs, pricing, booking, safety, testimonials } = content;
+  const { profile, intro, whyUs, pricing, booking, safety } = content;
   const featured = getFeaturedCitySeo(city.slug);
   const featuredService = featured?.perService?.[service.slug];
 
@@ -290,14 +270,6 @@ export default function CityServicePage({ params }) {
           <details className="faq-item">
             <summary>Is the service safe and discreet in {city.name}?</summary>
             <p>{safety}</p>
-          </details>
-          <details className="faq-item">
-            <summary>Which areas of {city.name} do you cover?</summary>
-            <p>
-              We cover all major areas of {city.name} including{" "}
-              {profile.areas.join(", ")}. Meetings can be arranged at premium
-              hotels like {profile.hotels[0]} and {profile.hotels[1] || profile.hotels[0]}, or any neutral venue you prefer.
-            </p>
           </details>
         </div>
       </section>
