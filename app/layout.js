@@ -26,7 +26,7 @@ export const metadata = {
     template: "%s | Safe Companion India",
   },
   description:
-    "Safe Companion India offers a genuine, verified male escort & companion service across selected cities in India including Bhopal, Indore, Mumbai, Delhi, Bangalore, Hyderabad, Pune, Kolkata & Chennai. 100% transparent pricing, no hidden charges, discreet bookings on WhatsApp.",
+    "Safe Companion India shares information about adult companionship enquiries in selected Indian cities. Contact the team to confirm current availability, pricing, and terms.",
   authors: [{ name: "Safe Companion India" }],
   creator: "Safe Companion India",
   publisher: "Safe Companion India",
@@ -56,7 +56,7 @@ export const metadata = {
     title:
       "Safe Companion India | Genuine Male Escort Service – No Hidden Charges",
     description:
-      "Genuine, verified male companion service for women across selected cities in India. Transparent pricing, zero hidden charges. Book discreetly on WhatsApp 24/7.",
+      "Information about adult companionship enquiries in selected Indian cities. Contact the team to confirm current availability and terms.",
     images: [
       {
         url: "/og-image.jpg",
@@ -70,7 +70,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Safe Companion India | Genuine Male Companion Service",
     description:
-      "Verified male escort & companion service across selected cities in India. Transparent rates, no hidden charges. Book on WhatsApp.",
+      "Information about adult companionship enquiries in selected Indian cities. Contact the team to confirm current availability and terms.",
     images: ["/og-image.jpg"],
   },
   verification: {
@@ -110,8 +110,7 @@ const organizationJsonLd = {
   logo: `${SITE_URL}/icon.svg`,
   image: `${SITE_URL}/icon.svg`,
   description:
-    "India's most trusted verified male escort and companion service across selected cities in India with transparent pricing and zero hidden charges. Established 2018.",
-  foundingDate: "2018",
+    "Information about adult companionship enquiries in selected cities in India.",
   email: "contact@safecompanion.in",
   contactPoint: [
     {
@@ -120,7 +119,6 @@ const organizationJsonLd = {
       contactType: "customer service",
       areaServed: "IN",
       availableLanguage: ["English", "Hindi"],
-      contactOption: "TollFree",
     },
     {
       "@type": "ContactPoint",
