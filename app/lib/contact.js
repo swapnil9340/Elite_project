@@ -6,7 +6,7 @@
 // =============================================================================
 
 // Mobile number (bina country code ke)
-export const PHONE_NUMBER = "8839247620";
+export const PHONE_NUMBER = "";
 
 // Country code (bina + ke)
 export const COUNTRY_CODE = "91";
