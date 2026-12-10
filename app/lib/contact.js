@@ -15,7 +15,7 @@ export const COUNTRY_CODE = "91";
 // spelling. Abhi account: @safecampanion (dhyan: "campanion", "companion" nahi).
 // NOTE: number-based `t.me/+91...` link kaam nahi karta — Telegram use private
 // group invite-code samajhta hai, isliye username hi use karna zaroori hai.
-export const TELEGRAM_USERNAME = "safecampanion";
+export const TELEGRAM_USERNAME = "@pur123000";
 
 // Telegram link — username se, taaki Chrome / mobile / app sab jagah seedha khule.
 export const telegramLink = `https://t.me/${TELEGRAM_USERNAME}`;
